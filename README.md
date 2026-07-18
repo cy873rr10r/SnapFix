@@ -137,10 +137,3 @@ streamlit run app.py
   rather than a search-quality problem.
 - Matching is fuzzy-field matching (`rapidfuzz`) on `product_code`/`error_code`, not
   semantic search — intentional simplification, see the pitch note above.
-
-## Out of scope (roadmap, not built)
-
-- Real webhook-triggered sync (Delivery API is queried live on every ask instead)
-- Query clustering / frequency threshold before drafting (drafts on first failure)
-- Customer-specific personalization via CRM/serial lookup
-- Auth / multi-user roles
