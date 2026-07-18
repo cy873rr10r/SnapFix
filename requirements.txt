@@ -1,0 +1,7 @@
+streamlit
+easyocr
+pytesseract
+Pillow
+requests
+rapidfuzz
+python-dotenv
